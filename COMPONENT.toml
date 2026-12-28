@@ -1,0 +1,14 @@
+[component]
+name = "SigmaOS-chmem"
+version = "0.1.0"
+description = "chmem — set a particular size or range of memory online/offline (util-linux port)"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-chmem"
+
+[contract]
+provides = ["sigmaos-chmem"]
+depends_on = []
+
+[maturity]
+level = "stable"
+tested = true
