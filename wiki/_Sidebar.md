@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [chmem_Wiki](chmem_Wiki.md) — SigmaOS-chmem Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-chmem — Development Plan
 
 ## Fleet
 
