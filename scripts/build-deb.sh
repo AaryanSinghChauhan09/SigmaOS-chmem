@@ -66,7 +66,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-chmem"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_chmem" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-chmem" \
         "${STAGE}/usr/bin/sigmaos-chmem"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-chmem/copyright"
